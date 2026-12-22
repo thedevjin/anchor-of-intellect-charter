@@ -1,0 +1,11 @@
+Anchor of Intellect · v0.2
+Copyright © 2026 Jin.
+
+The original text of Anchor of Intellect in this package is licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+The source texts are in `sources/ko/`, `sources/en/`, `sources/fr/`. The same license applies to the prose displayed on the corresponding HTML pages.
+
+Credit Jin, Anchor of Intellect. Identify the version you used and indicate any changes. Attribution does not imply endorsement.
+
+The text license does not extend to the website code, names, marks, linked company charters or third-party material. See LICENSE-CODE.md for the code license.
